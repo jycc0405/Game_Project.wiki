@@ -14,7 +14,7 @@
 
   + [오목](https://github.com/jycc0405/Game_Project/wiki/%EC%98%A4%EB%AA%A9) : [https://github.com/chad1994/NetworkOmok-windows-.git](https://github.com/chad1994/NetworkOmok-windows-.git)
 
-  + 체스 : [https://github.com/patosai/chess](https://github.com/patosai/chess.git)
+  + [체스](https://github.com/jycc0405/Game_Project/wiki/%EC%B2%B4%EC%8A%A4) : [https://github.com/patosai/chess](https://github.com/patosai/chess.git)
 
   + 틱택토 : [https://github.com/d0k/xxo.git](https://github.com/d0k/xxo.git)
 
