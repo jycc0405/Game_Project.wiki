@@ -12,7 +12,7 @@
 
 ## 사용 오픈 소스
 
-  + 오목 : [https://github.com/chad1994/NetworkOmok-windows-.git](https://github.com/chad1994/NetworkOmok-windows-.git)
+  + [오목] : [https://github.com/chad1994/NetworkOmok-windows-.git](https://github.com/chad1994/NetworkOmok-windows-.git)
 
   + 체스 : [https://github.com/patosai/chess](https://github.com/patosai/chess.git)
 
