@@ -18,6 +18,6 @@
 
   + 틱택토 : [https://github.com/d0k/xxo.git](https://github.com/d0k/xxo.git)
 
-  + 핑퐁 : [https://github.com/mkaski/MultiPong](https://github.com/mkaski/MultiPong.git)
+  + [핑퐁](https://github.com/jycc0405/Game_Project/wiki/%ED%95%91%ED%90%81) : [https://github.com/mkaski/MultiPong](https://github.com/mkaski/MultiPong.git)
 
 
