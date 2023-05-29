@@ -1,5 +1,3 @@
-Welcome to the Game_Project wiki!
-
 # 종합 게임 개발 프로젝트
 
 ## 개발 목표
