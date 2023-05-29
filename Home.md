@@ -13,4 +13,12 @@ Welcome to the Game_Project wiki!
 
 ## 사용 오픈 소스
 
+  + 오목 : [https://github.com/chad1994/NetworkOmok-windows-.git](https://github.com/chad1994/NetworkOmok-windows-.git)
+
+  + 체스 : [https://github.com/patosai/chess](https://github.com/patosai/chess.git)
+
+  + 틱택토 : [https://github.com/d0k/xxo.git](https://github.com/d0k/xxo.git)
+
+  + 핑퐁 : [https://github.com/mkaski/MultiPong](https://github.com/mkaski/MultiPong.git)
+
 
